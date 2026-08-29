@@ -4,7 +4,7 @@ An end-to-end AI automation system that runs a clinic's front desk: an AI voice 
 
 Built as a portfolio project to demonstrate practical AI automation for service businesses.
 
-[**[Watch the demo](#)** ](https://drive.google.com/file/d/1qyicKub3DDdUAJav9iHb5TQg3_wSkEGz/view?usp=sharing)· Portfolio (https://haniakhattak2005.github.io/Portfolio/)
+Watch the Demo Video (https://drive.google.com/file/d/1qyicKub3DDdUAJav9iHb5TQg3_wSkEGz/view?usp=sharing)
 
 ---
 
